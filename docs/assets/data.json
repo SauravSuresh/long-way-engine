@@ -19,7 +19,7 @@
       "become-capable-of-building-a-backend": {
         "area": "Learning",
         "done": null,
-        "end": "2027-04-20",
+        "end": "2027-04-21",
         "hours": 100.0,
         "hours_reached": false,
         "lane": "main",
@@ -31,7 +31,7 @@
           {
             "from": "2027-01-16",
             "lane": "main",
-            "to": "2027-04-20"
+            "to": "2027-04-21"
           }
         ],
         "start": "2027-01-16",
@@ -58,12 +58,12 @@
         "name": "Get the AWS Solutions Architect Certification",
         "segments": [
           {
-            "from": "2026-11-28",
+            "from": "2026-11-29",
             "lane": "main",
             "to": "2027-01-08"
           }
         ],
-        "start": "2026-11-28",
+        "start": "2026-11-29",
         "syllabus": "devops-ready",
         "track": [
           "Certifications",
@@ -73,7 +73,7 @@
       "previz-saas-development": {
         "area": "Work",
         "done": null,
-        "end": "2027-03-06",
+        "end": "2027-03-11",
         "hours": 50.0,
         "hours_reached": false,
         "lane": "side",
@@ -89,17 +89,17 @@
         "name": "Previz SaaS Development",
         "segments": [
           {
-            "from": "2026-11-28",
+            "from": "2026-11-29",
             "lane": "side",
             "to": "2027-01-08"
           },
           {
             "from": "2027-01-16",
             "lane": "side",
-            "to": "2027-03-06"
+            "to": "2027-03-11"
           }
         ],
-        "start": "2026-11-28",
+        "start": "2026-11-29",
         "syllabus": null,
         "track": null
       }
@@ -112,7 +112,7 @@
         "to": "2027-01-15"
       }
     ],
-    "today": "2026-11-28"
+    "today": "2026-11-29"
   },
   "shared": {
     "anki_card_count": 410,
@@ -209,13 +209,9 @@
       "books_state": {},
       "current_book": "Ultimate AWS Certified Solutions Architect Associate (Udemy)",
       "current_module": 1,
-      "day_of_journey": 104,
+      "day_of_journey": 105,
       "day_total": 335,
       "last_7_days": [
-        {
-          "date": "2026-11-21",
-          "state": "gray"
-        },
         {
           "date": "2026-11-22",
           "state": "gray"
@@ -239,6 +235,10 @@
         {
           "date": "2026-11-27",
           "state": "red"
+        },
+        {
+          "date": "2026-11-28",
+          "state": "gray"
         }
       ],
       "month": 3,
@@ -394,20 +394,20 @@
         "Daily": {
           "best": 1,
           "count": 0,
-          "hint": "rest day \u2014 no rituals scheduled"
+          "hint": "Sunday \u2014 rest day"
         },
         "Monthly post": {
           "best": 0,
           "count": 0,
-          "hint": "next post in 3 days"
+          "hint": "next post in 2 days"
         },
         "Weekly review": {
           "best": 0,
           "count": 0,
-          "hint": "next Friday in 6 days"
+          "hint": "next Friday in 5 days"
         }
       },
-      "today": "2026-11-28"
+      "today": "2026-11-29"
     },
     "marketplace-builder": {
       "adherence": {
@@ -463,13 +463,9 @@
       "books_state": {},
       "current_book": "The Go Programming Language",
       "current_module": 1,
-      "day_of_journey": 103,
+      "day_of_journey": 104,
       "day_total": 366,
       "last_7_days": [
-        {
-          "date": "2026-11-21",
-          "state": "gray"
-        },
         {
           "date": "2026-11-22",
           "state": "gray"
@@ -493,10 +489,14 @@
         {
           "date": "2026-11-27",
           "state": "gray"
+        },
+        {
+          "date": "2026-11-28",
+          "state": "gray"
         }
       ],
       "month": 3,
-      "paused": "Paused since 2026-10-12 (47 days)",
+      "paused": "Paused since 2026-10-12 (48 days)",
       "phase": 1,
       "practices": {
         "Code reading sessions": 0,
@@ -584,7 +584,7 @@
           "hint": "paused"
         }
       },
-      "today": "2026-11-28"
+      "today": "2026-11-29"
     }
   },
   "xp": {
