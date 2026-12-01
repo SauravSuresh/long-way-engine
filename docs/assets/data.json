@@ -12,14 +12,14 @@
     "deep_work_streak": 0,
     "discipline_streaks": {
       "anki": 0,
-      "gym": 1,
-      "writing": 0
+      "gym": 0,
+      "writing": 1
     },
     "milestones": {
       "become-capable-of-building-a-backend": {
         "area": "Learning",
         "done": null,
-        "end": "2027-04-21",
+        "end": "2027-04-22",
         "hours": 100.0,
         "hours_reached": false,
         "lane": "main",
@@ -29,12 +29,12 @@
         "name": "Become Capable of building a backend",
         "segments": [
           {
-            "from": "2027-01-16",
+            "from": "2027-01-19",
             "lane": "main",
-            "to": "2027-04-21"
+            "to": "2027-04-22"
           }
         ],
-        "start": "2027-01-16",
+        "start": "2027-01-19",
         "syllabus": "devops-ready",
         "track": [
           "Courses",
@@ -44,7 +44,7 @@
       "get-the-aws-solutions-architect-certification": {
         "area": "Learning",
         "done": null,
-        "end": "2027-01-08",
+        "end": "2027-01-11",
         "hours": 40.0,
         "hours_reached": false,
         "lane": "main",
@@ -58,12 +58,12 @@
         "name": "Get the AWS Solutions Architect Certification",
         "segments": [
           {
-            "from": "2026-11-30",
+            "from": "2026-12-01",
             "lane": "main",
-            "to": "2027-01-08"
+            "to": "2027-01-11"
           }
         ],
-        "start": "2026-11-30",
+        "start": "2026-12-01",
         "syllabus": "devops-ready",
         "track": [
           "Certifications",
@@ -89,17 +89,17 @@
         "name": "Previz SaaS Development",
         "segments": [
           {
-            "from": "2026-11-30",
+            "from": "2026-12-01",
             "lane": "side",
-            "to": "2027-01-08"
+            "to": "2027-01-11"
           },
           {
-            "from": "2027-01-16",
+            "from": "2027-01-19",
             "lane": "side",
             "to": "2027-03-11"
           }
         ],
-        "start": "2026-11-30",
+        "start": "2026-12-01",
         "syllabus": null,
         "track": null
       }
@@ -108,11 +108,11 @@
     "rest_until": null,
     "rests": [
       {
-        "from": "2027-01-09",
-        "to": "2027-01-15"
+        "from": "2027-01-12",
+        "to": "2027-01-18"
       }
     ],
-    "today": "2026-11-30"
+    "today": "2026-12-01"
   },
   "shared": {
     "anki_card_count": 410,
@@ -130,7 +130,7 @@
     "devops-ready": {
       "adherence": {
         "done": 1,
-        "expected": 60,
+        "expected": 61,
         "percent": 2,
         "since": "2026-08-17"
       },
@@ -209,13 +209,9 @@
       "books_state": {},
       "current_book": "Ultimate AWS Certified Solutions Architect Associate (Udemy)",
       "current_module": 1,
-      "day_of_journey": 106,
+      "day_of_journey": 107,
       "day_total": 335,
       "last_7_days": [
-        {
-          "date": "2026-11-23",
-          "state": "red"
-        },
         {
           "date": "2026-11-24",
           "state": "red"
@@ -239,6 +235,10 @@
         {
           "date": "2026-11-29",
           "state": "gray"
+        },
+        {
+          "date": "2026-11-30",
+          "state": "red"
         }
       ],
       "month": 3,
@@ -399,15 +399,15 @@
         "Monthly post": {
           "best": 0,
           "count": 0,
-          "hint": "next post in 1 day"
+          "hint": "monthly post due today"
         },
         "Weekly review": {
           "best": 0,
           "count": 0,
-          "hint": "next Friday in 4 days"
+          "hint": "next Friday in 3 days"
         }
       },
-      "today": "2026-11-30"
+      "today": "2026-12-01"
     },
     "marketplace-builder": {
       "adherence": {
@@ -463,13 +463,9 @@
       "books_state": {},
       "current_book": "The Go Programming Language",
       "current_module": 1,
-      "day_of_journey": 105,
+      "day_of_journey": 106,
       "day_total": 366,
       "last_7_days": [
-        {
-          "date": "2026-11-23",
-          "state": "gray"
-        },
         {
           "date": "2026-11-24",
           "state": "gray"
@@ -493,10 +489,14 @@
         {
           "date": "2026-11-29",
           "state": "gray"
+        },
+        {
+          "date": "2026-11-30",
+          "state": "gray"
         }
       ],
       "month": 3,
-      "paused": "Paused since 2026-10-12 (49 days)",
+      "paused": "Paused since 2026-10-12 (50 days)",
       "phase": 1,
       "practices": {
         "Code reading sessions": 0,
@@ -584,7 +584,7 @@
           "hint": "paused"
         }
       },
-      "today": "2026-11-30"
+      "today": "2026-12-01"
     }
   },
   "xp": {
