@@ -2107,3 +2107,12 @@
 - Dashboard: ok
 - Errors: 0
 
+## 2026-12-05 (Asia/Kolkata)
+- Run at: 2026-12-05 08:27 IST
+- Created: 2 (weekly-reflection, weekly-state-review)
+- Skipped (cache hit): 1 (module-1-onboarding)
+- Reflection stubs created: 1 (/home/runner/work/long-way-engine/long-way-engine/reflections/devops-ready/weekly/2026-W49.md)
+- Reflection metadata updated: 0
+- Dashboard: ok
+- Errors: 0
+
