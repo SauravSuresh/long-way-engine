@@ -133,6 +133,8 @@
     "3c666b3b2f1db7cc": {
       "created_at": "2026-12-05T02:57:33.409779+00:00",
       "due_date": "2026-12-05",
+      "missed_at": "2026-12-06",
+      "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j7CF5RxfH96mH95"
     },
@@ -187,19 +189,6 @@
       "status": "missed",
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6hq763wX2vWvRMp5"
-    },
-    "5a605b1fd355e3c8": {
-      "created_at": "2026-10-06T01:47:39.819995+00:00",
-      "due_date": "persistent",
-      "persistent_action": {
-        "days": 365,
-        "reason": "emergency",
-        "type": "set_pause"
-      },
-      "persistent_category": "emergency-pause",
-      "persistent_consumed": false,
-      "template_id": "persistent-emergency-pause",
-      "todoist_task_id": "6hh8CxG4xVQCgh3X"
     },
     "5c34b50f2adbfa87": {
       "block_minutes": 90,
@@ -385,6 +374,8 @@
     "b25a9a4e86ae8c23": {
       "created_at": "2026-12-05T02:57:34.136695+00:00",
       "due_date": "2026-12-05",
+      "missed_at": "2026-12-06",
+      "status": "missed",
       "template_id": "weekly-state-review",
       "todoist_task_id": "6j7CF5XPqCxVw2hX"
     },
@@ -1772,7 +1763,9 @@
       "block_minutes": 100,
       "created_at": "2026-12-05T02:57:35.086161+00:00",
       "due_date": "2026-12-05",
+      "missed_at": "2026-12-06",
       "season_milestone": "previz-saas-development",
+      "status": "missed",
       "template_id": "seasons:block",
       "todoist_task_id": "6j7CF5f7cmrqRRWf"
     },
@@ -2824,6 +2817,8 @@
       "created_at": "2026-12-05T02:57:35.422970+00:00",
       "discipline": "writing",
       "due_date": "2026-12-05",
+      "missed_at": "2026-12-06",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6j7CF5c7gMWq5cjf"
     }
