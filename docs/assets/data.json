@@ -58,12 +58,12 @@
         "name": "Get the AWS Solutions Architect Certification",
         "segments": [
           {
-            "from": "2026-12-06",
+            "from": "2026-12-07",
             "lane": "main",
             "to": "2027-01-15"
           }
         ],
-        "start": "2026-12-06",
+        "start": "2026-12-07",
         "syllabus": "devops-ready",
         "track": [
           "Certifications",
@@ -89,7 +89,7 @@
         "name": "Previz SaaS Development",
         "segments": [
           {
-            "from": "2026-12-06",
+            "from": "2026-12-07",
             "lane": "side",
             "to": "2027-01-15"
           },
@@ -99,7 +99,7 @@
             "to": "2027-03-18"
           }
         ],
-        "start": "2026-12-06",
+        "start": "2026-12-07",
         "syllabus": null,
         "track": null
       }
@@ -112,7 +112,7 @@
         "to": "2027-01-22"
       }
     ],
-    "today": "2026-12-06"
+    "today": "2026-12-07"
   },
   "shared": {
     "anki_card_count": 410,
@@ -209,13 +209,9 @@
       "books_state": {},
       "current_book": "Ultimate AWS Certified Solutions Architect Associate (Udemy)",
       "current_module": 1,
-      "day_of_journey": 112,
+      "day_of_journey": 113,
       "day_total": 335,
       "last_7_days": [
-        {
-          "date": "2026-11-29",
-          "state": "gray"
-        },
         {
           "date": "2026-11-30",
           "state": "red"
@@ -238,6 +234,10 @@
         },
         {
           "date": "2026-12-05",
+          "state": "gray"
+        },
+        {
+          "date": "2026-12-06",
           "state": "gray"
         }
       ],
@@ -401,20 +401,20 @@
         "Daily": {
           "best": 1,
           "count": 0,
-          "hint": "Sunday \u2014 rest day"
+          "hint": "complete morning reading + Anki today to start"
         },
         "Monthly post": {
           "best": 0,
           "count": 0,
-          "hint": "next post in 26 days"
+          "hint": "next post in 25 days"
         },
         "Weekly review": {
           "best": 0,
           "count": 0,
-          "hint": "next Friday in 5 days"
+          "hint": "next Friday in 4 days"
         }
       },
-      "today": "2026-12-06"
+      "today": "2026-12-07"
     },
     "marketplace-builder": {
       "adherence": {
@@ -470,13 +470,9 @@
       "books_state": {},
       "current_book": "The Go Programming Language",
       "current_module": 1,
-      "day_of_journey": 111,
+      "day_of_journey": 112,
       "day_total": 366,
       "last_7_days": [
-        {
-          "date": "2026-11-29",
-          "state": "gray"
-        },
         {
           "date": "2026-11-30",
           "state": "gray"
@@ -500,10 +496,14 @@
         {
           "date": "2026-12-05",
           "state": "gray"
+        },
+        {
+          "date": "2026-12-06",
+          "state": "gray"
         }
       ],
       "month": 4,
-      "paused": "Paused since 2026-10-12 (55 days)",
+      "paused": "Paused since 2026-10-12 (56 days)",
       "phase": 2,
       "practices": {
         "Code reading sessions": 0,
@@ -591,7 +591,7 @@
           "hint": "paused"
         }
       },
-      "today": "2026-12-06"
+      "today": "2026-12-07"
     }
   },
   "xp": {
