@@ -176,6 +176,14 @@
       "template_id": "weekly-state-review",
       "todoist_task_id": "6hv3H7mQ7w7vvvpX"
     },
+    "48ca11e3de14ad60": {
+      "block_minutes": 90,
+      "created_at": "2026-12-11T10:57:46.588647+00:00",
+      "due_date": "2026-12-11",
+      "season_milestone": "get-the-aws-solutions-architect-certification",
+      "template_id": "weekday-morning-study-friday",
+      "todoist_task_id": "6j8hhvq67CqQf255"
+    },
     "4c0fa7c59d725e44": {
       "block_minutes": 90,
       "created_at": "2026-12-03T21:01:55.936796+00:00",
@@ -1816,7 +1824,9 @@
       "block_minutes": 90,
       "created_at": "2026-12-10T09:49:04.699524+00:00",
       "due_date": "2026-12-10",
+      "missed_at": "2026-12-11",
       "season_milestone": "previz-saas-development",
+      "status": "missed",
       "template_id": "seasons:block",
       "todoist_task_id": "6j8QrfqmFmW5rJPf"
     },
@@ -2202,8 +2212,17 @@
       "created_at": "2026-12-10T09:49:05.689525+00:00",
       "discipline": "anki",
       "due_date": "2026-12-10",
+      "missed_at": "2026-12-11",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6j8QrfqpFr5XcGf7"
+    },
+    "seasons:disc:anki:2026-12-11": {
+      "created_at": "2026-12-11T10:57:47.896884+00:00",
+      "discipline": "anki",
+      "due_date": "2026-12-11",
+      "template_id": "seasons:disc:anki",
+      "todoist_task_id": "6j8hhvwvwpvP4FFf"
     },
     "seasons:disc:gym:2026-10-12": {
       "completed_at": "2026-10-13",
@@ -2515,6 +2534,8 @@
       "created_at": "2026-12-10T09:49:06.036554+00:00",
       "discipline": "gym",
       "due_date": "2026-12-10",
+      "missed_at": "2026-12-11",
+      "status": "missed",
       "template_id": "seasons:disc:gym",
       "todoist_task_id": "6j8QrfwWcPjjHrJf"
     },
@@ -2972,8 +2993,17 @@
       "created_at": "2026-12-10T09:49:05.357755+00:00",
       "discipline": "writing",
       "due_date": "2026-12-10",
+      "missed_at": "2026-12-11",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6j8Qrfq2qmCGGGJf"
+    },
+    "seasons:disc:writing:2026-12-11": {
+      "created_at": "2026-12-11T10:57:47.408689+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-11",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6j8hhvppCGQ8Rgp7"
     }
   }
 }
