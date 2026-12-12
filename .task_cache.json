@@ -66,14 +66,6 @@
       "template_id": "weekday-morning-study-wednesday",
       "todoist_task_id": "6hxXvH9J2q7pJMMX"
     },
-    "1b64ca12516bfd50": {
-      "created_at": "2026-10-12T00:38:44.221632+00:00",
-      "due_date": "2026-10-12",
-      "missed_at": "2026-10-13",
-      "status": "missed",
-      "template_id": "weekday-morning-study-monday",
-      "todoist_task_id": "6hjWrH98hJcV3XVX"
-    },
     "1e0f016bbd1e768f": {
       "block_minutes": 90,
       "created_at": "2026-11-10T03:39:13.724196+00:00",
@@ -180,7 +172,9 @@
       "block_minutes": 90,
       "created_at": "2026-12-11T10:57:46.588647+00:00",
       "due_date": "2026-12-11",
+      "missed_at": "2026-12-12",
       "season_milestone": "get-the-aws-solutions-architect-certification",
+      "status": "missed",
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6j8hhvq67CqQf255"
     },
@@ -380,6 +374,12 @@
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6j5JVr32w9C2hh4X"
     },
+    "98c176e3329712d6": {
+      "created_at": "2026-12-12T11:15:56.456582+00:00",
+      "due_date": "2026-12-12",
+      "template_id": "weekly-state-review",
+      "todoist_task_id": "6j8xGjJwx7C32X6X"
+    },
     "99354673ef05ca0b": {
       "created_at": "2026-11-21T02:35:11.293051+00:00",
       "due_date": "2026-11-21",
@@ -500,12 +500,6 @@
       "template_id": "monthly-github-project-publish",
       "todoist_task_id": "6j6JR7p4p5JgGWF5"
     },
-    "e8faa12fee657d5d": {
-      "created_at": "2026-10-12T00:38:44.832070+00:00",
-      "due_date": "module:1",
-      "template_id": "module-1-onboarding",
-      "todoist_task_id": "6hjWrH9VFxwHhgfX"
-    },
     "ea294fd1be9f0507": {
       "created_at": "2026-10-15T23:43:27.128586+00:00",
       "due_date": "2026-10-16",
@@ -538,15 +532,11 @@
       "template_id": "weekly-state-review",
       "todoist_task_id": "6hqJWR4G23fh2Gw5"
     },
-    "seasons:block:get-the-aws-solutions-architect-certification:2026-10-12": {
-      "block_minutes": 90,
-      "created_at": "2026-10-12T00:38:45.346673+00:00",
-      "due_date": "2026-10-12",
-      "missed_at": "2026-10-13",
-      "season_milestone": "get-the-aws-solutions-architect-certification",
-      "status": "missed",
-      "template_id": "seasons:block",
-      "todoist_task_id": "6hjWrHG3vmPpmcwX"
+    "fe7215b26cd31e7c": {
+      "created_at": "2026-12-12T11:15:55.728558+00:00",
+      "due_date": "2026-12-12",
+      "template_id": "weekly-reflection",
+      "todoist_task_id": "6j8xGjM88mpx5PM5"
     },
     "seasons:block:get-the-aws-solutions-architect-certification:2026-10-13": {
       "block_minutes": 90,
@@ -1830,6 +1820,14 @@
       "template_id": "seasons:block",
       "todoist_task_id": "6j8QrfqmFmW5rJPf"
     },
+    "seasons:block:previz-saas-development:2026-12-12": {
+      "block_minutes": 100,
+      "created_at": "2026-12-12T11:15:57.404535+00:00",
+      "due_date": "2026-12-12",
+      "season_milestone": "previz-saas-development",
+      "template_id": "seasons:block",
+      "todoist_task_id": "6j8xGjW9mQfC9vhf"
+    },
     "seasons:disc:anki:2026-10-12": {
       "completed_at": "2026-10-13",
       "created_at": "2026-10-12T00:38:46.126057+00:00",
@@ -2221,6 +2219,8 @@
       "created_at": "2026-12-11T10:57:47.896884+00:00",
       "discipline": "anki",
       "due_date": "2026-12-11",
+      "missed_at": "2026-12-12",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6j8hhvwvwpvP4FFf"
     },
@@ -3002,8 +3002,17 @@
       "created_at": "2026-12-11T10:57:47.408689+00:00",
       "discipline": "writing",
       "due_date": "2026-12-11",
+      "missed_at": "2026-12-12",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6j8hhvppCGQ8Rgp7"
+    },
+    "seasons:disc:writing:2026-12-12": {
+      "created_at": "2026-12-12T11:15:57.747122+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-12",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6j8xGjV2FJ8JxCXf"
     }
   }
 }
