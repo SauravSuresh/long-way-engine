@@ -19,7 +19,7 @@
       "become-capable-of-building-a-backend": {
         "area": "Learning",
         "done": null,
-        "end": "2027-05-04",
+        "end": "2027-05-05",
         "hours": 100.0,
         "hours_reached": false,
         "lane": "main",
@@ -31,7 +31,7 @@
           {
             "from": "2027-01-30",
             "lane": "main",
-            "to": "2027-05-04"
+            "to": "2027-05-05"
           }
         ],
         "start": "2027-01-30",
@@ -58,12 +58,12 @@
         "name": "Get the AWS Solutions Architect Certification",
         "segments": [
           {
-            "from": "2026-12-12",
+            "from": "2026-12-13",
             "lane": "main",
             "to": "2027-01-22"
           }
         ],
-        "start": "2026-12-12",
+        "start": "2026-12-13",
         "syllabus": "devops-ready",
         "track": [
           "Certifications",
@@ -73,7 +73,7 @@
       "previz-saas-development": {
         "area": "Work",
         "done": null,
-        "end": "2027-03-20",
+        "end": "2027-03-25",
         "hours": 50.0,
         "hours_reached": false,
         "lane": "side",
@@ -89,17 +89,17 @@
         "name": "Previz SaaS Development",
         "segments": [
           {
-            "from": "2026-12-12",
+            "from": "2026-12-13",
             "lane": "side",
             "to": "2027-01-22"
           },
           {
             "from": "2027-01-30",
             "lane": "side",
-            "to": "2027-03-20"
+            "to": "2027-03-25"
           }
         ],
-        "start": "2026-12-12",
+        "start": "2026-12-13",
         "syllabus": null,
         "track": null
       }
@@ -112,7 +112,7 @@
         "to": "2027-01-29"
       }
     ],
-    "today": "2026-12-12"
+    "today": "2026-12-13"
   },
   "shared": {
     "anki_card_count": 410,
@@ -209,13 +209,9 @@
       "books_state": {},
       "current_book": "Ultimate AWS Certified Solutions Architect Associate (Udemy)",
       "current_module": 1,
-      "day_of_journey": 118,
+      "day_of_journey": 119,
       "day_total": 335,
       "last_7_days": [
-        {
-          "date": "2026-12-05",
-          "state": "gray"
-        },
         {
           "date": "2026-12-06",
           "state": "gray"
@@ -239,6 +235,10 @@
         {
           "date": "2026-12-11",
           "state": "red"
+        },
+        {
+          "date": "2026-12-12",
+          "state": "gray"
         }
       ],
       "month": 4,
@@ -408,20 +408,20 @@
         "Daily": {
           "best": 1,
           "count": 0,
-          "hint": "rest day \u2014 no rituals scheduled"
+          "hint": "Sunday \u2014 rest day"
         },
         "Monthly post": {
           "best": 0,
           "count": 0,
-          "hint": "next post in 20 days"
+          "hint": "next post in 19 days"
         },
         "Weekly review": {
           "best": 0,
           "count": 0,
-          "hint": "next Friday in 6 days"
+          "hint": "next Friday in 5 days"
         }
       },
-      "today": "2026-12-12"
+      "today": "2026-12-13"
     },
     "marketplace-builder": {
       "adherence": {
@@ -477,13 +477,9 @@
       "books_state": {},
       "current_book": "The Go Programming Language",
       "current_module": 1,
-      "day_of_journey": 117,
+      "day_of_journey": 118,
       "day_total": 366,
       "last_7_days": [
-        {
-          "date": "2026-12-05",
-          "state": "gray"
-        },
         {
           "date": "2026-12-06",
           "state": "gray"
@@ -507,10 +503,14 @@
         {
           "date": "2026-12-11",
           "state": "gray"
+        },
+        {
+          "date": "2026-12-12",
+          "state": "gray"
         }
       ],
       "month": 4,
-      "paused": "Paused since 2026-10-12 (61 days)",
+      "paused": "Paused since 2026-10-12 (62 days)",
       "phase": 2,
       "practices": {
         "Code reading sessions": 0,
@@ -598,7 +598,7 @@
           "hint": "paused"
         }
       },
-      "today": "2026-12-12"
+      "today": "2026-12-13"
     }
   },
   "xp": {

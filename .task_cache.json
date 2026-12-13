@@ -377,6 +377,8 @@
     "98c176e3329712d6": {
       "created_at": "2026-12-12T11:15:56.456582+00:00",
       "due_date": "2026-12-12",
+      "missed_at": "2026-12-13",
+      "status": "missed",
       "template_id": "weekly-state-review",
       "todoist_task_id": "6j8xGjJwx7C32X6X"
     },
@@ -387,14 +389,6 @@
       "status": "missed",
       "template_id": "weekly-state-review",
       "todoist_task_id": "6j3xC48Vgp65RWHX"
-    },
-    "9df94af07647f493": {
-      "created_at": "2026-10-13T02:37:52.780070+00:00",
-      "due_date": "2026-10-13",
-      "missed_at": "2026-10-14",
-      "status": "missed",
-      "template_id": "weekday-morning-study-tuesday",
-      "todoist_task_id": "6hjpxxvfrfhPwJQX"
     },
     "a48fa9ffed5b6733": {
       "block_minutes": 90,
@@ -535,18 +529,10 @@
     "fe7215b26cd31e7c": {
       "created_at": "2026-12-12T11:15:55.728558+00:00",
       "due_date": "2026-12-12",
+      "missed_at": "2026-12-13",
+      "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j8xGjM88mpx5PM5"
-    },
-    "seasons:block:get-the-aws-solutions-architect-certification:2026-10-13": {
-      "block_minutes": 90,
-      "created_at": "2026-10-13T02:37:54.119869+00:00",
-      "due_date": "2026-10-13",
-      "missed_at": "2026-10-14",
-      "season_milestone": "get-the-aws-solutions-architect-certification",
-      "status": "missed",
-      "template_id": "seasons:block",
-      "todoist_task_id": "6hjq224MwpHxrVQX"
     },
     "seasons:block:get-the-aws-solutions-architect-certification:2026-10-14": {
       "block_minutes": 90,
@@ -1824,7 +1810,9 @@
       "block_minutes": 100,
       "created_at": "2026-12-12T11:15:57.404535+00:00",
       "due_date": "2026-12-12",
+      "missed_at": "2026-12-13",
       "season_milestone": "previz-saas-development",
+      "status": "missed",
       "template_id": "seasons:block",
       "todoist_task_id": "6j8xGjW9mQfC9vhf"
     },
@@ -3011,6 +2999,8 @@
       "created_at": "2026-12-12T11:15:57.747122+00:00",
       "discipline": "writing",
       "due_date": "2026-12-12",
+      "missed_at": "2026-12-13",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6j8xGjV2FJ8JxCXf"
     }
