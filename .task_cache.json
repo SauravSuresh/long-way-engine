@@ -70,7 +70,9 @@
       "block_minutes": 90,
       "created_at": "2026-12-15T15:30:22.422348+00:00",
       "due_date": "2026-12-15",
+      "missed_at": "2026-12-16",
       "season_milestone": "get-the-aws-solutions-architect-certification",
+      "status": "missed",
       "template_id": "weekday-morning-study-tuesday",
       "todoist_task_id": "6j9h6Vvg8RRfR685"
     },
@@ -163,6 +165,8 @@
     "3a1104f9187028ef": {
       "created_at": "2026-12-15T15:30:23.280011+00:00",
       "due_date": "2026-12-15",
+      "missed_at": "2026-12-16",
+      "status": "missed",
       "template_id": "monthly-certification-prep",
       "todoist_task_id": "6j9h6Vwr78QvXJc5"
     },
@@ -336,14 +340,6 @@
       "template_id": "weekday-morning-study-monday",
       "todoist_task_id": "6hqqJvQPR72WWjg5"
     },
-    "85a54f4fa207c159": {
-      "created_at": "2026-10-16T23:42:44.569906+00:00",
-      "due_date": "2026-10-17",
-      "missed_at": "2026-10-18",
-      "status": "missed",
-      "template_id": "weekly-state-review",
-      "todoist_task_id": "6hmj443hgjR7q9QX"
-    },
     "86a17b05eb43d323": {
       "block_minutes": 90,
       "created_at": "2026-11-03T02:57:56.304270+00:00",
@@ -468,14 +464,6 @@
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j3xC46mhXxv4j85"
     },
-    "cc49b72c9156cf86": {
-      "created_at": "2026-10-16T23:42:43.888091+00:00",
-      "due_date": "2026-10-17",
-      "missed_at": "2026-10-18",
-      "status": "missed",
-      "template_id": "weekly-reflection",
-      "todoist_task_id": "6hmj43wpcmF3wg9X"
-    },
     "d27ff6abe23e0791": {
       "block_minutes": 90,
       "created_at": "2026-11-25T04:21:54.381981+00:00",
@@ -485,6 +473,14 @@
       "status": "missed",
       "template_id": "weekday-morning-study-wednesday",
       "todoist_task_id": "6j4vm4JfjwMX47PX"
+    },
+    "d82abc791e7aef22": {
+      "block_minutes": 90,
+      "created_at": "2026-12-16T09:31:57.627850+00:00",
+      "due_date": "2026-12-16",
+      "season_milestone": "get-the-aws-solutions-architect-certification",
+      "template_id": "weekday-morning-study-wednesday",
+      "todoist_task_id": "6j9rjfqq2FvMgQGX"
     },
     "df269416238b6e13": {
       "created_at": "2026-12-01T09:59:43.040654+00:00",
@@ -2202,8 +2198,17 @@
       "created_at": "2026-12-15T15:30:24.638403+00:00",
       "discipline": "anki",
       "due_date": "2026-12-15",
+      "missed_at": "2026-12-16",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6j9h6W53rG3rCFq7"
+    },
+    "seasons:disc:anki:2026-12-16": {
+      "created_at": "2026-12-16T09:31:59.634858+00:00",
+      "discipline": "anki",
+      "due_date": "2026-12-16",
+      "template_id": "seasons:disc:anki",
+      "todoist_task_id": "6j9rjfx3FrPXPFW7"
     },
     "seasons:disc:gym:2026-10-12": {
       "completed_at": "2026-10-13",
@@ -2533,8 +2538,17 @@
       "created_at": "2026-12-15T15:30:24.990299+00:00",
       "discipline": "gym",
       "due_date": "2026-12-15",
+      "missed_at": "2026-12-16",
+      "status": "missed",
       "template_id": "seasons:disc:gym",
       "todoist_task_id": "6j9h6W78FQmmV9ff"
+    },
+    "seasons:disc:gym:2026-12-16": {
+      "created_at": "2026-12-16T09:32:00.028750+00:00",
+      "discipline": "gym",
+      "due_date": "2026-12-16",
+      "template_id": "seasons:disc:gym",
+      "todoist_task_id": "6j9rjg3jvrCfFCxf"
     },
     "seasons:disc:writing:2026-10-12": {
       "completed_at": "2026-10-13",
@@ -3026,8 +3040,17 @@
       "created_at": "2026-12-15T15:30:24.343769+00:00",
       "discipline": "writing",
       "due_date": "2026-12-15",
+      "missed_at": "2026-12-16",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6j9h6W574WvX3P4f"
+    },
+    "seasons:disc:writing:2026-12-16": {
+      "created_at": "2026-12-16T09:31:59.343830+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-16",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6j9rjfrwHQ2p3QJf"
     }
   }
 }
