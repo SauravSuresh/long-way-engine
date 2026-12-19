@@ -156,7 +156,9 @@
       "block_minutes": 90,
       "created_at": "2026-12-18T00:49:55.660370+00:00",
       "due_date": "2026-12-18",
+      "missed_at": "2026-12-19",
       "season_milestone": "get-the-aws-solutions-architect-certification",
+      "status": "missed",
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6jCF3HcXpJRVM3g5"
     },
@@ -410,6 +412,12 @@
       "template_id": "monthly-retrospective",
       "todoist_task_id": "6hv3H7gFFPxxMH3X"
     },
+    "a9d594c53590c827": {
+      "created_at": "2026-12-19T00:43:55.816375+00:00",
+      "due_date": "2026-12-19",
+      "template_id": "weekly-reflection",
+      "todoist_task_id": "6jCRR7PVJprjWxQ5"
+    },
     "acbd28b32fe0ba5b": {
       "created_at": "2026-11-28T03:22:21.721571+00:00",
       "due_date": "2026-11-28",
@@ -445,6 +453,12 @@
       "status": "missed",
       "template_id": "weekday-morning-study-tuesday",
       "todoist_task_id": "6j6JR7hGqwQcFHhX"
+    },
+    "c39f1fbe9444d389": {
+      "created_at": "2026-12-19T00:43:56.551011+00:00",
+      "due_date": "2026-12-19",
+      "template_id": "weekly-state-review",
+      "todoist_task_id": "6jCRR7R7PpCpmggX"
     },
     "c767cb93a568c1d9": {
       "block_minutes": 90,
@@ -1791,6 +1805,14 @@
       "template_id": "seasons:block",
       "todoist_task_id": "6jC3qXp3mGhQ65J7"
     },
+    "seasons:block:previz-saas-development:2026-12-19": {
+      "block_minutes": 100,
+      "created_at": "2026-12-19T00:43:57.665914+00:00",
+      "due_date": "2026-12-19",
+      "season_milestone": "previz-saas-development",
+      "template_id": "seasons:block",
+      "todoist_task_id": "6jCRR7XvghXV676f"
+    },
     "seasons:disc:anki:2026-10-12": {
       "completed_at": "2026-10-13",
       "created_at": "2026-10-12T00:38:46.126057+00:00",
@@ -2227,6 +2249,8 @@
       "created_at": "2026-12-18T00:49:57.385072+00:00",
       "discipline": "anki",
       "due_date": "2026-12-18",
+      "missed_at": "2026-12-19",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6jCF3HhFCqX5xJw7"
     },
@@ -3098,8 +3122,17 @@
       "created_at": "2026-12-18T00:49:56.806553+00:00",
       "discipline": "writing",
       "due_date": "2026-12-18",
+      "missed_at": "2026-12-19",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6jCF3Hf77p5q8Jvf"
+    },
+    "seasons:disc:writing:2026-12-19": {
+      "created_at": "2026-12-19T00:43:58.069818+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-19",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6jCRR7cJCPw4wXcf"
     }
   }
 }
