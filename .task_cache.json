@@ -20,14 +20,6 @@
       "template_id": "weekday-morning-study-wednesday",
       "todoist_task_id": "6j8988Gpfx2Rv3f5"
     },
-    "0d249e97be62b07e": {
-      "created_at": "2026-10-20T23:58:51.524331+00:00",
-      "due_date": "2026-10-21",
-      "missed_at": "2026-10-22",
-      "status": "missed",
-      "template_id": "weekday-morning-study-wednesday",
-      "todoist_task_id": "6hpg5xJ4CRPxjXvX"
-    },
     "10e877de63f018b0": {
       "block_minutes": 90,
       "created_at": "2026-11-02T00:54:26.208697+00:00",
@@ -133,14 +125,6 @@
       "status": "missed",
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6j3hggcq57GQx3M5"
-    },
-    "2c99b4b4df93764c": {
-      "created_at": "2026-10-20T00:27:31.110723+00:00",
-      "due_date": "2026-10-20",
-      "missed_at": "2026-10-21",
-      "status": "missed",
-      "template_id": "weekday-morning-study-tuesday",
-      "todoist_task_id": "6hpPjwFjrm2PcmPX"
     },
     "30cffc652dff8986": {
       "block_minutes": 90,
@@ -415,6 +399,8 @@
     "a9d594c53590c827": {
       "created_at": "2026-12-19T00:43:55.816375+00:00",
       "due_date": "2026-12-19",
+      "missed_at": "2026-12-20",
+      "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6jCRR7PVJprjWxQ5"
     },
@@ -457,6 +443,8 @@
     "c39f1fbe9444d389": {
       "created_at": "2026-12-19T00:43:56.551011+00:00",
       "due_date": "2026-12-19",
+      "missed_at": "2026-12-20",
+      "status": "missed",
       "template_id": "weekly-state-review",
       "todoist_task_id": "6jCRR7R7PpCpmggX"
     },
@@ -543,26 +531,6 @@
       "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j8xGjM88mpx5PM5"
-    },
-    "seasons:block:get-the-aws-solutions-architect-certification:2026-10-20": {
-      "block_minutes": 90,
-      "created_at": "2026-10-20T00:27:32.795083+00:00",
-      "due_date": "2026-10-20",
-      "missed_at": "2026-10-21",
-      "season_milestone": "get-the-aws-solutions-architect-certification",
-      "status": "missed",
-      "template_id": "seasons:block",
-      "todoist_task_id": "6hpPjwM9c3G8Phx5"
-    },
-    "seasons:block:get-the-aws-solutions-architect-certification:2026-10-21": {
-      "block_minutes": 90,
-      "created_at": "2026-10-20T23:58:53.277258+00:00",
-      "due_date": "2026-10-21",
-      "missed_at": "2026-10-22",
-      "season_milestone": "get-the-aws-solutions-architect-certification",
-      "status": "missed",
-      "template_id": "seasons:block",
-      "todoist_task_id": "6hpg5xXX9gMvGhWX"
     },
     "seasons:block:get-the-aws-solutions-architect-certification:2026-10-23": {
       "block_minutes": 90,
@@ -1809,7 +1777,9 @@
       "block_minutes": 100,
       "created_at": "2026-12-19T00:43:57.665914+00:00",
       "due_date": "2026-12-19",
+      "missed_at": "2026-12-20",
       "season_milestone": "previz-saas-development",
+      "status": "missed",
       "template_id": "seasons:block",
       "todoist_task_id": "6jCRR7XvghXV676f"
     },
@@ -3131,6 +3101,8 @@
       "created_at": "2026-12-19T00:43:58.069818+00:00",
       "discipline": "writing",
       "due_date": "2026-12-19",
+      "missed_at": "2026-12-20",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6jCRR7cJCPw4wXcf"
     }
