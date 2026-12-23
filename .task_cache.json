@@ -112,17 +112,11 @@
       "block_minutes": 90,
       "created_at": "2026-12-22T02:45:38.767056+00:00",
       "due_date": "2026-12-22",
+      "missed_at": "2026-12-23",
       "season_milestone": "get-the-aws-solutions-architect-certification",
+      "status": "missed",
       "template_id": "weekday-morning-study-tuesday",
       "todoist_task_id": "6jF9XqfXr7JvF44X"
-    },
-    "2944a687fe3b1586": {
-      "completed_at": "2026-10-25",
-      "created_at": "2026-10-23T23:53:24.445881+00:00",
-      "due_date": "2026-10-24",
-      "status": "completed",
-      "template_id": "weekly-reflection",
-      "todoist_task_id": "6hqJWQxgrgxqfPfX"
     },
     "298ba9738008c041": {
       "block_minutes": 90,
@@ -218,14 +212,6 @@
       "template_id": "weekday-morning-study-monday",
       "todoist_task_id": "6j64jGJhFJhFWG75"
     },
-    "5a2685bee6a08913": {
-      "created_at": "2026-10-23T00:01:38.190770+00:00",
-      "due_date": "2026-10-23",
-      "missed_at": "2026-10-24",
-      "status": "missed",
-      "template_id": "weekday-morning-study-friday",
-      "todoist_task_id": "6hq763wX2vWvRMp5"
-    },
     "5c34b50f2adbfa87": {
       "block_minutes": 90,
       "created_at": "2026-10-28T00:34:54.613336+00:00",
@@ -305,6 +291,14 @@
       "status": "completed",
       "template_id": "weekday-morning-study-tuesday",
       "todoist_task_id": "6hr5F8p6Cw5wwMvX"
+    },
+    "7a685ba88566386b": {
+      "block_minutes": 90,
+      "created_at": "2026-12-23T01:29:48.868882+00:00",
+      "due_date": "2026-12-23",
+      "season_milestone": "get-the-aws-solutions-architect-certification",
+      "template_id": "weekday-morning-study-wednesday",
+      "todoist_task_id": "6jFPh3Qv4VCvq6HX"
     },
     "7e8c0eac20b25ea2": {
       "block_minutes": 90,
@@ -526,14 +520,6 @@
       "template_id": "weekly-reflection",
       "todoist_task_id": "6hv3H7hjfmGqrwQX"
     },
-    "fd20edffca252746": {
-      "completed_at": "2026-10-25",
-      "created_at": "2026-10-23T23:53:25.058337+00:00",
-      "due_date": "2026-10-24",
-      "status": "completed",
-      "template_id": "weekly-state-review",
-      "todoist_task_id": "6hqJWR4G23fh2Gw5"
-    },
     "fe7215b26cd31e7c": {
       "created_at": "2026-12-12T11:15:55.728558+00:00",
       "due_date": "2026-12-12",
@@ -541,17 +527,6 @@
       "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j8xGjM88mpx5PM5"
-    },
-    "seasons:block:get-the-aws-solutions-architect-certification:2026-10-23": {
-      "block_minutes": 90,
-      "completed_at": "2026-10-24",
-      "created_at": "2026-10-23T00:01:39.480263+00:00",
-      "due_date": "2026-10-23",
-      "season_logged": true,
-      "season_milestone": "get-the-aws-solutions-architect-certification",
-      "status": "completed",
-      "template_id": "seasons:block",
-      "todoist_task_id": "6hq7644Vh7qv2Fq5"
     }
   },
   "long-way": {
@@ -2247,8 +2222,17 @@
       "created_at": "2026-12-22T02:45:40.583963+00:00",
       "discipline": "anki",
       "due_date": "2026-12-22",
+      "missed_at": "2026-12-23",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6jF9XqmHjrvrCmwf"
+    },
+    "seasons:disc:anki:2026-12-23": {
+      "created_at": "2026-12-23T01:29:50.570150+00:00",
+      "discipline": "anki",
+      "due_date": "2026-12-23",
+      "template_id": "seasons:disc:anki",
+      "todoist_task_id": "6jFPh3VgMg747QQf"
     },
     "seasons:disc:gym:2026-10-12": {
       "completed_at": "2026-10-13",
@@ -2614,8 +2598,17 @@
       "created_at": "2026-12-22T02:45:41.062014+00:00",
       "discipline": "gym",
       "due_date": "2026-12-22",
+      "missed_at": "2026-12-23",
+      "status": "missed",
       "template_id": "seasons:disc:gym",
       "todoist_task_id": "6jF9XqvX82HqmfRf"
+    },
+    "seasons:disc:gym:2026-12-23": {
+      "created_at": "2026-12-23T01:29:50.871582+00:00",
+      "discipline": "gym",
+      "due_date": "2026-12-23",
+      "template_id": "seasons:disc:gym",
+      "todoist_task_id": "6jFPh3WQM4VX7rF7"
     },
     "seasons:disc:writing:2026-10-12": {
       "completed_at": "2026-10-13",
@@ -3161,8 +3154,17 @@
       "created_at": "2026-12-22T02:45:40.245145+00:00",
       "discipline": "writing",
       "due_date": "2026-12-22",
+      "missed_at": "2026-12-23",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6jF9XqpfpxWMqJF7"
+    },
+    "seasons:disc:writing:2026-12-23": {
+      "created_at": "2026-12-23T01:29:50.105564+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-23",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6jFPh3WGX6mp6wV7"
     }
   }
 }
