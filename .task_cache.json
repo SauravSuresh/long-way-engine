@@ -302,6 +302,12 @@
       "template_id": "weekday-morning-study-wednesday",
       "todoist_task_id": "6jFPh3Qv4VCvq6HX"
     },
+    "7b3ec799074b7e6d": {
+      "created_at": "2026-12-26T01:25:44.158396+00:00",
+      "due_date": "2026-12-26",
+      "template_id": "monthly-retrospective",
+      "todoist_task_id": "6jG77m9qHcXv5Q8X"
+    },
     "7e8c0eac20b25ea2": {
       "block_minutes": 90,
       "created_at": "2026-11-18T02:58:28.913136+00:00",
@@ -374,6 +380,12 @@
       "template_id": "weekly-state-review",
       "todoist_task_id": "6j3xC48Vgp65RWHX"
     },
+    "a2031147217bbdb9": {
+      "created_at": "2026-12-26T01:25:45.301988+00:00",
+      "due_date": "2026-12-26",
+      "template_id": "weekly-state-review",
+      "todoist_task_id": "6jG77mM3hJVxc5R5"
+    },
     "a48fa9ffed5b6733": {
       "block_minutes": 90,
       "created_at": "2026-11-16T01:10:33.616097+00:00",
@@ -407,6 +419,12 @@
       "status": "missed",
       "template_id": "weekly-reflection",
       "todoist_task_id": "6j5XwWcXpMG26275"
+    },
+    "aeb326c918530afa": {
+      "created_at": "2026-12-26T01:25:44.944198+00:00",
+      "due_date": "2026-12-26",
+      "template_id": "weekly-reflection",
+      "todoist_task_id": "6jG77mJFqJ6rVC85"
     },
     "b25a9a4e86ae8c23": {
       "created_at": "2026-12-05T02:57:34.136695+00:00",
@@ -476,7 +494,9 @@
       "block_minutes": 90,
       "created_at": "2026-12-25T01:29:15.880325+00:00",
       "due_date": "2026-12-25",
+      "missed_at": "2026-12-26",
       "season_milestone": "get-the-aws-solutions-architect-certification",
+      "status": "missed",
       "template_id": "weekday-morning-study-friday",
       "todoist_task_id": "6jFvgW998vhXgCQ5"
     },
@@ -1778,6 +1798,14 @@
       "template_id": "seasons:block",
       "todoist_task_id": "6jFg9wxF2RWH4qPf"
     },
+    "seasons:block:previz-saas-development:2026-12-26": {
+      "block_minutes": 100,
+      "created_at": "2026-12-26T01:25:46.295836+00:00",
+      "due_date": "2026-12-26",
+      "season_milestone": "previz-saas-development",
+      "template_id": "seasons:block",
+      "todoist_task_id": "6jG77mR48gGMcCW7"
+    },
     "seasons:disc:anki:2026-10-12": {
       "completed_at": "2026-10-13",
       "created_at": "2026-10-12T00:38:46.126057+00:00",
@@ -2259,6 +2287,8 @@
       "created_at": "2026-12-25T01:29:17.276173+00:00",
       "discipline": "anki",
       "due_date": "2026-12-25",
+      "missed_at": "2026-12-26",
+      "status": "missed",
       "template_id": "seasons:disc:anki",
       "todoist_task_id": "6jFvgWHJCx8MM7gf"
     },
@@ -3220,8 +3250,17 @@
       "created_at": "2026-12-25T01:29:16.916072+00:00",
       "discipline": "writing",
       "due_date": "2026-12-25",
+      "missed_at": "2026-12-26",
+      "status": "missed",
       "template_id": "seasons:disc:writing",
       "todoist_task_id": "6jFvgWHMmxHj6Mrf"
+    },
+    "seasons:disc:writing:2026-12-26": {
+      "created_at": "2026-12-26T01:25:46.678456+00:00",
+      "discipline": "writing",
+      "due_date": "2026-12-26",
+      "template_id": "seasons:disc:writing",
+      "todoist_task_id": "6jG77mMfhJJMq76f"
     }
   }
 }
